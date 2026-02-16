@@ -6,8 +6,8 @@ A simple real-time bookmark manager built using **Next.js (App Router)**, **Supa
 
 ## 🚀 Live Demo
 
-🔗 Live URL: https://your-vercel-url.vercel.app  
-📂 GitHub Repo: https://github.com/your-username/your-repo
+🔗 Live URL: https://smart-bookmark-app-ecru-gamma.vercel.app/
+📂 GitHub Repo: https://github.com/Durai-R/smart-bookmark-app
 
 ---
 
